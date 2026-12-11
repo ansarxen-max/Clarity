@@ -17,11 +17,11 @@ main {
 }
 
 h2 {
-    font-size: 45px;
+    font-size: 35px;
 }
 
 h3 {
-    font-size: 35px;
+    font-size: 28px;
 }
 
 p {
@@ -553,6 +553,8 @@ button:hover {
 
 .portfolio-section{
     margin-top: 50px;
+    width: 100%;
+    
 }
 
 
@@ -563,6 +565,8 @@ button:hover {
 .port-buttons{
     display: flex;
     margin-top: 20px;
+    align-items: center;
+    justify-content: center;
     gap: 20px;
 }
 
@@ -584,6 +588,26 @@ button:hover {
     color: white;
 }
 
+
+/* Total Project */
+
+.total-projects{
+    display: grid;
+    padding: 4% 5%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    
+}
+
+
+.project{
+    border: solid;
+    border-width: 0.1px;
+    border-color:  rgb(255, 255, 255, 50%);;
+    border-radius: 25px;
+}
+
+
 .product{
     display: flex;
     justify-content: space-between;
@@ -591,8 +615,14 @@ button:hover {
 }
 
 .project-image{
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.project-image img{
+    border-radius: 25px 25px 0px 0px;
     width: 100%;
-    height: 400px;
 }
 
 .fa-solid,.rating p{
@@ -609,6 +639,38 @@ button:hover {
     color: #524DD3;
     background-color: #1b1f43;
 }
+
+.project-bottom{
+    display: flex;
+    gap: 10px;
+}
+
+.tools{
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: #1b1f43;
+    
+}
+
+.tools p{
+    color: rgb(255, 255, 255, 100%);
+
+}
+
+.project-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+}
+
+.project-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
 
 
 
