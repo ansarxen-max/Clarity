@@ -762,6 +762,12 @@ button:hover {
 .p-button{
     border-radius: 15px;
 }
+#all-projects{
+    background-color: transparent;
+    color: #524DD3;
+    border-color: #524DD3;
+    border: solid;
+}
 
 /* Portfolio Section Ended */
 
@@ -782,6 +788,7 @@ button:hover {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 25px;
     margin-top: 50px;
 }
@@ -793,6 +800,7 @@ button:hover {
     text-align: center;
     flex-wrap: wrap;
     gap: 15px;
+    max-width: 385px;
     background-color: #14152A;
     padding: 25px;
     border-radius: 25px;
@@ -834,12 +842,7 @@ padding-right: 10%;
     color: #524DD3;
 }
 
-#all-projects{
-    background-color: transparent;
-    color: #524DD3;
-    border-color: #524DD3;
-    border: solid;
-}
+
 
 
 
