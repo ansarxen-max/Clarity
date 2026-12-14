@@ -414,8 +414,9 @@ button:hover {
     border-style: solid;
     border-width: 0.5px;
     border-radius: 10px;
-    border-color: rgb(255, 255, 255, 20%);
+   border-color: #43416b;
     padding: 30px 50px;
+    background-color:#14152A;
 }
 
 .service-col:hover {
@@ -507,8 +508,9 @@ button:hover {
     border-style: solid;
     border-width: 0.5px;
     border-radius: 10px;
-    border-color: rgb(255, 255, 255, 20%);
+    border-color: #43416b;
     padding: 30px 50px;
+    background-color:#14152A;
 
 }
 
@@ -535,7 +537,7 @@ button:hover {
     white-space: nowrap;
 }
 
-.grid-button:hover{
+.grid-button:hover {
     box-shadow: 0px 5px 10px 0px rgb(21, 153, 240);
 }
 
@@ -551,18 +553,18 @@ button:hover {
 
 /* Portfolio Section Started */
 
-.portfolio-section{
+.portfolio-section {
     margin-top: 50px;
     width: 100%;
-    
+
 }
 
 
-.Portfolio-head{
+.Portfolio-head {
     text-align: center;
 }
 
-.port-buttons{
+.port-buttons {
     display: flex;
     margin-top: 20px;
     align-items: center;
@@ -570,12 +572,12 @@ button:hover {
     gap: 20px;
 }
 
-.port-buttons button{
-    
+.port-buttons button {
+
     padding: 12px 9px;
 }
 
-.port-but{
+.port-but, #p-button {
     background-color: transparent;
     border-style: solid;
     border-color: #524DD3;
@@ -583,7 +585,7 @@ button:hover {
     border-width: 2px;
 }
 
-.port-but:hover{
+.port-but, #p-button:hover    {
     background-color: #524DD3;
     color: white;
 }
@@ -591,85 +593,253 @@ button:hover {
 
 /* Total Project */
 
-.total-projects{
+.total-projects {
     display: grid;
     padding: 4% 5%;
+    align-items: center;
+    justify-content: center;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    
+
 }
 
 
-.project{
+.project {
+    display: flex;
+    flex-direction: column;
     border: solid;
     border-width: 0.1px;
-    border-color:  rgb(255, 255, 255, 50%);;
+    border-color:#43416b;;
     border-radius: 25px;
+    background-color:#14152A;
+
+}
+
+.p-image:hover{
+    position: absolute;
+    transform: translate(0px, -8px);
+    transition: 0.5s;
+}
+
+.project:hover{
+    transform: translate(0px, -8px);
+    transition: 0.5s;
+    border-color: #524DD3;
 }
 
 
-.product{
+.product {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.project-image{
+.image-visual {
     display: block;
     object-fit: cover;
     object-position: center;
+    overflow: hidden;
+    border-radius: 25px 25px 0px 0px;
 }
 
-.project-image img{
+.visual-image img {
     border-radius: 25px 25px 0px 0px;
     width: 100%;
+    max-width: 500px;
+
+   
 }
 
-.fa-solid,.rating p{
-    color: rgb(255, 255, 25);
+.visual-image :hover{
+     transform: scale(1.1, 1.1);
+     transition: 0.9s;
+}
+
+.visual-image{
+    position: relative;
+}
+
+.visual-color{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 99%;
+    border-radius: 25px 25px 0px 0px;
+    top: 0px;
+    background-color: rgb(97, 57, 208, 70%);
+    position: absolute;
+    transform: scale(1, 1);
+    transition: 0.9s;
+    opacity: 0%;
+  
+}
+
+.visual-color:hover{
+    opacity: 100%;
+}
+
+#view{
+    font-size: 25px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    background-color: #05071E;
+}
+
+.fa-solid,
+.rating p {
+    color: #FBBF24;
 }
 
 .rating {
     display: flex;
 }
 
-.item{
+.item {
     border-radius: 50px;
     padding: 5px 10px;
     color: #524DD3;
     background-color: #1b1f43;
 }
 
-.project-bottom{
+.project-bottom {
     display: flex;
     gap: 10px;
 }
 
-.tools{
+.tools {
     padding: 10px 20px;
     border-radius: 50px;
     background-color: #1b1f43;
-    
+
 }
 
-.tools p{
+.tools p {
     color: rgb(255, 255, 255, 100%);
 
 }
 
-.project-content{
+.project-content {
     display: flex;
     flex-direction: column;
     gap: 20px;
     padding: 20px 30px;
 }
 
-.project-texts{
+.project-texts {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
+
+.project-practice{
+    display: flex;
+    padding: 2% ;
+    margin-left: 5% ;
+    margin-right: 5%;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    border: solid;
+    border-width: .1px;
+    border-radius: 25px;
+    border-color: #43416b;
+    background-color:#14152A;
+}
+
+.project-button{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.p-button{
+    border-radius: 15px;
+}
+
+/* Portfolio Section Ended */
+
+
+
+/* why us */
+
+
+.section-us{
+
+    padding: 4% 5%;
+}
+.us-head{
+    text-align: center;
+}
+
+.us-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.us-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: #14152A;
+    padding: 25px;
+    border-radius: 25px;
+    border: solid;
+    border-width: 0.5px;
+    border-color: #1b1f43;
+
+}
+
+.us-hr{
+    height: 2px;
+    background-color: #43416b;
+    width: 90%;
+}
+
+.us-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.us-texts p{
+padding-left: 10%;
+padding-right: 10%;
+}
+
+#us-image{
+    color: white;
+    border-radius: 15px;
+    font-size: 40px;
+    padding: 20px;
+    border: solid;
+    border-width: 5px;
+    border-color: #2c2f4a;
+}
+
+.rate-color{
+    font-size: 33px;
+    color: #524DD3;
+}
+
+#all-projects{
+    background-color: transparent;
+    color: #524DD3;
+    border-color: #524DD3;
+    border: solid;
+}
 
 
 
@@ -695,12 +865,12 @@ button:hover {
 /* @media queries */
 
 
-@media screen and (max-width: 720px) {
+@media screen and (max-width: 790px) {
     header ul {
         display: none;
     }
 
-    .banner-section{
+    .banner-section {
         box-sizing: border-box;
     }
 
@@ -729,6 +899,12 @@ button:hover {
     .banner-image {
         width: 80%;
         margin-top: 50px;
+    }
+
+    .banner-image img {
+        width: 100%;
+        max-width: 550px;
+        height: auto;
     }
 
     p {
@@ -973,7 +1149,7 @@ button:hover {
         border-width: 0.5px;
         border-radius: 10px;
         border-color: rgb(255, 255, 255, 20%);
-        padding: 20px ;
+        padding: 20px;
 
     }
 
@@ -1007,7 +1183,185 @@ button:hover {
 
     /* Service Section Ended */
 
+
+
+
+
+    /* Portfolio Section Started */
+
+
+
+
+
+
+.port-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: auto;
 }
+
+
+/* Total Project */
+
+.total-projects {
+    display: grid;
+    padding: 4% 5%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: auto;
+    flex-wrap: wrap;
+
+}
+
+
+
+
+.project{
+    width: 100%;
+    max-width: 500px;
+    overflow: hidden;
+
+}
+
+
+.product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.image-visual {
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    overflow: hidden;
+    border-radius: 25px 25px 0px 0px;
+}
+
+.visual-image img {
+    border-radius: 25px 25px 0px 0px;
+    width: 100%;
+    max-width: 400px;
+
+   
+}
+
+.visual-image :hover{
+     transform: scale(1.1, 1.1);
+     transition: 0.9s;
+}
+
+.visual-image{
+    position: relative;
+}
+
+.visual-color{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 99%;
+    border-radius: 25px 25px 0px 0px;
+    top: 0px;
+    background-color: rgb(97, 57, 208, 70%);
+    position: absolute;
+    transform: scale(1, 1);
+    transition: 0.9s;
+    opacity: 0%;
+  
+}
+
+.visual-color:hover{
+    opacity: 100%;
+}
+
+#view{
+    padding: 20px 25px;
+    border-radius: 10px;
+    color: white;
+    background-color: #05071E;
+}
+
+.fa-solid,
+.rating p {
+    color: rgb(255, 255, 25);
+}
+
+.rating {
+    display: flex;
+}
+
+.item {
+    border-radius: 50px;
+    padding: 5px 10px;
+    color: #524DD3;
+    background-color: #1b1f43;
+}
+
+.project-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
+}
+
+.tools {
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: #1b1f43;
+
+}
+
+.tools p {
+    color: rgb(255, 255, 255, 100%);
+
+}
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+}
+
+.project-texts {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+
+.project-practice{
+    display: flex;
+    padding: 5% ;
+    margin-left: 5% ;
+    margin-right: 5%;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px;
+    border: solid;
+    border-width: .1px;
+    border-radius: 25px;
+    border-color: #43416b;
+    background-color:#14152A;
+}
+
+}
+
+
+
+
+
+
+
 
 
 
@@ -1030,4 +1384,47 @@ button:hover {
         background: linear-gradient(to right, #b4573b, #be370e);
     }
 
+
+    /* Service Section Ended */
+
+
+    /* Portfolio Section Started */
+
+
+    .total-projects {
+    display: grid;
+    padding: 4% 5%;
+    grid-template-columns: repeat(1, 1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+}
+
+.visual-image img {
+    border-radius: 25px 25px 0px 0px;
+    width: 100%;
+    max-width: none;
+
+   
+}
+
+    
+
+}
+
+
+
+
+@media screen and ( min-width:730px) and (max-width: 920px){
+
+
+    .total-projects {
+    display: grid;
+    padding: 4% 5%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: auto;
+    flex-wrap: wrap;
+
+}
 }
