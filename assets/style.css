@@ -569,12 +569,15 @@ button:hover {
 .portfolio-section {
     margin-top: 50px;
     width: 100%;
+    padding: 4% 5%;
 
 }
 
 
 .Portfolio-head {
     text-align: center;
+    padding-left: 10%;
+    padding-right: 10%;
 }
 
 .port-buttons {
