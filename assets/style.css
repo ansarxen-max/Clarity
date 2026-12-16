@@ -1243,6 +1243,7 @@ padding-right: 10%;
     }
 
     .about-images {
+        margin-top: 50px;
         display: flex;
         align-items: center;
         justify-content: center;
